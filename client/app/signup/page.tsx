@@ -34,8 +34,7 @@ export default function SignInCard() {
 
   const [formData, setFormData] = useState<FormData>({
     username: "",
-    email: "",
-    password: ""
+    email: ""
   });
  const handleInput = (
     e: React.ChangeEvent<HTMLInputElement>
